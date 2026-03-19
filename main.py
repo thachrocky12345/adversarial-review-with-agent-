@@ -11,6 +11,10 @@ Demonstrates the full Proposer -> Critic -> Arbiter loop with:
 Run with: python main.py
 """
 
+import utils.clients
+import utils.http_session
+import utils.transport
+import utils.session
 import logging
 import sys
 from dotenv import load_dotenv
